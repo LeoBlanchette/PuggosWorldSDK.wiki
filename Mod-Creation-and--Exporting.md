@@ -14,6 +14,11 @@ The Generate Mod button will generate the mod assuming it is properly set up. Si
 
 What is happening "under the hood" is that when you provide **.dat file objects** to the list shown in the above example, it will loop through these **.dat file objects** and export the necessary meta data that the game uses to the appropriate directory. It also takes care of the sensitive folder naming for you. 
 
+### Generic Data File
+This creates a .dat file object, the kind mentioned in the previous [Database Documentation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/.dat-File-Database) preceding this doc.  
+
+The data file must be named after the mod folder itself. 
+
 ### Mod Set
 
 ### Crafting Recipe
