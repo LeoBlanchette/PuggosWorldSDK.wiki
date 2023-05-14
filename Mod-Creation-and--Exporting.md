@@ -27,7 +27,7 @@ This is the "Mod" object that is responsible for handling your mod. **ExampleMod
 
 The Generate Mod button will generate the mod assuming it is properly set up. Since you provided the path to the Unturned directory in previous steps, the mod will export to: **Unturned/Sandbox/Bundles**.
 
-What is happening "under the hood" is that when you provide **.dat file objects** to the list shown in the above example, it will loop through these **.dat file objects** and export the necessary meta data that the game uses to the appropriate directory. It also takes care of the sensitive folder naming for you. 
+What is happening "under the hood" is that when you provide **.dat file objects** as showin the above example, it will loop through these **.dat file objects** and export the necessary meta data that the game uses to the appropriate directory. It also takes care of the sensitive folder naming for you. 
 
 ### Generic Data File
 
