@@ -5,3 +5,5 @@ Mod creation for Unturned can be difficult at times, especially if you are new t
 So I created PuggosWorldSDK to handle these issues. 
 
 Please join this project if you find it useful and would like to contribute. 
+
+_Why "Puggo's World"? That was the name of my modding theme for Unturned when I modded it back around 2018 :)_
