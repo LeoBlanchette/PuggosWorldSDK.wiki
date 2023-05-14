@@ -57,7 +57,7 @@ These can live anywhere in your project. They are useful for exporting groups of
 
 These can be created separately from the usual **.dat file objects**. These are special since they create blueprint entries in the resulting .dat files. You may hover over the fields in the editor to see more explanation of how to use them. 
 
-At the bottom of every Generic Data File, our (**.dat file objects**) you will find a field that contains these crafting recipe objects. _You must connect these to their accompanying .dat files for them to work._
+At the bottom of every Generic Data File, (our **.dat file objects**) you will find a field that contains these crafting recipe objects. _You must connect these to their accompanying .dat files for them to work._
 
 When the export is running, it loops through them. Note that you can have multiple blueprints connected to one .dat file, and it will loop through the blueprints incrementing them properly for the resulting meta data (actual Unturned .dat files). 
 
