@@ -1,3 +1,13 @@
+### For a fast example...
+In your Unity project that you set up in previous steps, you will find an example mod at:
+
+```
+Assets/PuggosWorldSDK/ExampleMod/
+```
+Simply double-click the Unity icon in that folder (that is a unity package) and it will automatically import for you. Study the structure of the mod, and it will be useful to understand what follows here.
+
+## The Finer Details. 
+
 We have a few editor-friendly serializable objects that manage mod creation for you. 
 
 There are a few Unturned-modding object types types, which you can create from the Create Menu. 
