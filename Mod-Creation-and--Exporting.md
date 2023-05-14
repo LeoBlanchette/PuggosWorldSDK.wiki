@@ -87,3 +87,21 @@ ModSet
 
 ...etc...
 ```
+
+If you have not done so already, open the example found in your project:
+
+```
+Assets/PuggosWorldSDK/ExampleMod/
+```
+Simply double-click the Unity icon in that folder (that is a unity package) and it will automatically import for you. Study the structure of the mod, and it will be useful to understand what we have been speaking about.
+
+## !!!IMPORTANT!!!
+Missing this is the #1 reason the mod will not work. _Mind the masterbundle system plz_. 
+
+If you already do Unturned mods, then assigning a folder as an assetbundle is not new to you. But let us stress it here. Your folder structure, as in the GeeBee mod, should be like this:
+
+```
+Assets/UnturnedMods/GeeBee
+```
+
+Please note again. _All Unturned mods must go in the UnturnedMods folder_. The mod folder (GeeBee, in this case) must be labeled after the masterbundle (geebee.masterbundle, in this case). Directly in that folder, for consistency, should be the ModSettings object that you will use for exporting the mod individually. 
