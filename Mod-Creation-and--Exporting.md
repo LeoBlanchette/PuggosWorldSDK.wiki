@@ -43,6 +43,8 @@ This is an important file. Going after the convention of Unturned modding, the a
 
 As a side note, the **UnturnedMods** directory that was created in the installation steps is the ONLY ONE you will create mods out of. I set it up this way to maintain the strict folder structure the Unturned needs, and it standardizes the process a bit. 
 
+This system will not work outside of the **UnturnedMods** folder.
+
 ### Mod Set
 
 ![Mod Set](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/8-Mod-Set-Example-1.png?raw=true)
