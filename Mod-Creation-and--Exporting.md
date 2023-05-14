@@ -23,7 +23,7 @@ There are a few Unturned-modding object types, which you can create from the Cre
 
 ![Unturned Mod Settings Object](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/6-Mod-Settings-Object.png?raw=true)
 
-This is the "Mod" object that is responsible for handling your mod. **ExampleMod **will become **examplemod.masterbundle** in the export. [The masterbundle system that Unturned presently uses is explained in the documentation for modding in general.](https://unturned.info/Modding/GettingStarted/). 
+This is the "Mod" object that is responsible for handling your mod. **ExampleMod** will become **examplemod.masterbundle** in the export. [The masterbundle system that Unturned presently uses is explained in the documentation for modding in general.](https://unturned.info/Modding/GettingStarted/). 
 
 The Generate Mod button will generate the mod assuming it is properly set up. Since you provided the path to the Unturned directory in previous steps, the mod will export to: **Unturned/Sandbox/Bundles**.
 
