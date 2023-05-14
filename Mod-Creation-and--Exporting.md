@@ -105,3 +105,18 @@ Assets/UnturnedMods/GeeBee
 ```
 
 Please note again. _All Unturned mods must go in the UnturnedMods folder_. The mod folder (GeeBee, in this case) must be labeled after the masterbundle (geebee.masterbundle, in this case). Directly in that folder, for consistency, should be the ModSettings object that you will use for exporting the mod individually. 
+
+[In the introductions ](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Getting-Started) I mentioned the necessity of learning the general Unturned modding documentation. The  masterbundle system is a big part of this, so I will not explain it at length here. 
+
+Please note, however, that the Mod Name in the mod settings object should be named after the masterbundle. 
+
+So, **examplemod.masterbundle** requires the mod name to be **ExampleMod** (the camel-case letters do not matter here).
+
+So to end this part of the documentation, try exporting the GeeBee mod by pushing the "Generate Mod" button. It should end up in the Unturned folder: 
+```
+\Unturned\Sandbox\Bundles
+```
+
+If you start Unturned from that Unturned install, you should be able to spawn in the vehicle by going into single player mode (cheats enabled) and typing: **/vehicle 8888**. That should spawn the GeeBee. Please note that the in-game operations are a subject out of this scope. But this is common stuff for Unturned. 
+
+That will end this part of these docs. 
