@@ -15,12 +15,36 @@ The Generate Mod button will generate the mod assuming it is properly set up. Si
 What is happening "under the hood" is that when you provide **.dat file objects** to the list shown in the above example, it will loop through these **.dat file objects** and export the necessary meta data that the game uses to the appropriate directory. It also takes care of the sensitive folder naming for you. 
 
 ### Generic Data File
-This creates a .dat file object, the kind mentioned in the previous [Database Documentation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/.dat-File-Database) preceding this doc.  
 
-The data file must be named after the mod folder itself. 
+**_The following is important. Please take careful note here. _**
+
+**This creates a .dat file object**, the kind mentioned in the previous [Database Documentation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/.dat-File-Database) preceding this doc.  
+
+The data file must be named after the mod folder itself. Study this screenshot:
+
+![Mod Folder Structure](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/7-Dat-File-Example-2.png)
+
+This is an important file. Going after the convention of Unturned modding, the actual filename of the object here must be the same as the folder name it will reside in. Is is also good for organization and search-ability to do this as well. 
+
+As a side note, the **UnturnedMods** directory that was created in the installation steps is the ONLY ONE you will create mods out of. I set it up this way to maintain the strict folder structure the Unturned needs, and it standardizes the process a bit. 
 
 ### Mod Set
 
+![Mod Set](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/8-Mod-Set-Example-1.png?raw=true)
+
+These can live anywhere in your project. They are useful for exporting groups of mods, and automatically creating IDs between them. Side note: the ID system can be a little tricky because of ID clashes made by other modders. But this automates the process for you, which is useful for very large projects. 
+
 ### Crafting Recipe
 
+![Crafting Recipes](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/9-Crafting-Example-1.png?raw=true)
+
+These can be created separately from the usual **.dat file objects**. These are special since they create blueprint entries in the resulting .dat files. You may hover over the fields in the editor to see more explanation of how to use them. 
+
+At the bottom of every Generic Data File, our (**.dat file objects**) you will find a field that contains these crafting recipe objects. _You must connect these to their accompanying .dat files for them to work._
+
+When the export is running, it loops through them. Note that you can have multiple blueprints connected to one .dat file, and it will loop through the blueprints incrementing them properly for the resulting meta data (actual Unturned .dat files). 
+
+At the bottom of the **recipe objects** you can also add arbitrary entries, since (as mentioned in previous places) there are so many types of variables / types that Unturned consumes from the .dat files, its impractical to try to reproduce them all. We have only reproduced the ones that are most relevant to the PuggosWorldSDK system. 
+
 ### Mod Global Settings
+You can safely ignore this. It contains the functionality for saving your Unturned install path. Technically it must remain a singleton. Since one is already provided, you do not have to make one. 
