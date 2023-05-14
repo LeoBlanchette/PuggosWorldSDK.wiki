@@ -48,3 +48,27 @@ At the bottom of the **recipe objects** you can also add arbitrary entries, sinc
 
 ### Mod Global Settings
 You can safely ignore this. It contains the functionality for saving your Unturned install path. Technically it must remain a singleton. Since one is already provided, you do not have to make one. 
+
+## Mod Creation and Exporting, In Greater Detail
+
+These main serializable objects mentioned above link together to harmonize the elements of your mod. This gets extremely useful when creating complex crafting systems. 
+
+Take note that the system works by linking these objects together. This is typical Unity workflow, but I mention it anyways. 
+
+So your hierarchy for a functioning mod will look like this, where children connect to parents:
+
+```
+ModSet 
+-- ModSettings 
+---- DatFile 
+-------- CraftingRecipe 
+---- DatFile 
+-------- CraftingRecipe 
+-------- CraftingRecipe 
+---- DatFile 
+-- ModSettings 
+---- DatFile 
+---- DatFile 
+
+...etc...
+```
