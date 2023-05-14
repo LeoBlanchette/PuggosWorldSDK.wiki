@@ -15,7 +15,7 @@ Simply double-click the Unity icon in that folder (that is a unity package) and 
 
 We have a few editor-friendly serializable objects that manage mod creation for you. 
 
-There are a few Unturned-modding object types types, which you can create from the Create Menu. 
+There are a few Unturned-modding object types, which you can create from the Create Menu. 
 
 ![Creating Mod Serializable Objects](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/5-example.png?raw=true)
 
