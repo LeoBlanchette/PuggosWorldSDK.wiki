@@ -120,3 +120,5 @@ So to end this part of the documentation, try exporting the GeeBee mod by pushin
 If you start Unturned from that Unturned install, you should be able to spawn in the vehicle by going into single player mode (cheats enabled) and typing: **/vehicle 8888**. That should spawn the GeeBee. Please note that the in-game operations are a subject out of this scope. But this is common stuff for Unturned. 
 
 That will end this part of these docs. 
+
+## [Next: Creating Crafting Recipies...](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Creating-Crafting-Recipes)
