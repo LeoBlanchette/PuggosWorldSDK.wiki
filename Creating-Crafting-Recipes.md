@@ -67,3 +67,9 @@ As you can see, the blueprints can be very sensitive as one wrong integer or mis
 
 So instead of editing a text file similar to above, I can do this instead:
 
+![Unturned Recipe Example](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/12-Recipe-Example.png?raw=true)
+
+This should be enough explanation (with the working example) to get you started in using this system in recipe making. You may see the closing remarks if you wish, but you should be good to go. 
+
+
+ 
