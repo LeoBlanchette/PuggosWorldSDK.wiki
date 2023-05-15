@@ -5,4 +5,4 @@
   - [.dat File Database](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/.dat-File-Database)
   - [Mod Creation / Exporting](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Mod-Creation-and--Exporting)  
   - [Creating Crafting Recipes](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Creating-Crafting-Recipes)
-- [Conclusion](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Final-Notes)
+- [Final Notes](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Final-Notes)
