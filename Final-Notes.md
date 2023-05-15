@@ -1,0 +1,4 @@
+
+### Knowledge in Modding Unturned is Still Required
+
+Since we are on this topic let me mention an issue I had. I had made an invalid mod, and I could not spawn it into the game. The reason was that the type of object I was creating required a very specific object type. I had to get the help of experienced modders in the Unturned Discord. So to put it in a metaphor, a better plane has advantages, but the pilot must still know his aviation. Better tools give advantages, but the craftsman must still be skilled. And in this case, the introduction of convenience might also disadvantage problem-solving abilities that come from observing and editing low-level details. Even with some of the more redundant tasks removed, content creation of this sort requires practice and problem solving. I mention this because this system will likely be used by seasoned pros and creative newcomers. Having reasonable expectations is a big part of success, so I mention it here. 
