@@ -70,7 +70,7 @@ These main serializable objects mentioned above link together to harmonize the e
 
 Take note that the system works by linking these objects together. This is typical Unity workflow, but I mention it anyways. 
 
-So your hierarchy for a functioning mod will look like this, where children connect to parents:
+So your hierarchy for a functioning mod will look like this, **where children connect to parents**:
 
 ```
 ModSet 
