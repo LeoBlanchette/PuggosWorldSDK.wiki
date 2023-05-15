@@ -7,3 +7,5 @@ So I developed PuggosWorldSDK to handle these issues.
 Please join this project if you find it useful and would like to contribute. 
 
 _Why "Puggo's World"? That was the name of my modding theme for Unturned when I modded it back around 2018 :)_
+
+## [Next: Getting Started](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Getting-Started)
