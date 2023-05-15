@@ -96,7 +96,7 @@ Assets/PuggosWorldSDK/ExampleMod/
 Simply double-click the Unity icon in that folder (that is a unity package) and it will automatically import for you. Study the structure of the mod, and it will be useful to understand what we have been speaking about.
 
 ## !!!IMPORTANT!!!
-Missing this is the #1 reason the mod will not work. _Mind the masterbundle system plz_. 
+Misunderstanding the masterbundle system or using it incorrectly will make the mod faulty. _Mind the masterbundle system plz_. _(If you have problems in-game testing your mods, be sure to check the Unturned logs. These will often state the cause of the issue)._
 
 If you already do Unturned mods, then assigning a folder as an assetbundle is not new to you. But let us stress it here. Your folder structure, as in the GeeBee mod, should be like this:
 
