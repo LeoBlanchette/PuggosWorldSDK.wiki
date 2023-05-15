@@ -77,3 +77,5 @@ Go to **PuggosWorld ->** Setup...
 The 4th option, the item Database, is optional. Due to it being a labor-intensive operation for Unity, I've included it pre-installed in this repository. However you may have to run it occasionally if the game is updated and new content is added.  I will mention more about this in the Basic Concepts section.
 
 Now you have a complete installation. Please proceed to the Basic Concepts section for some brief introductions to the SDK.
+
+## [Next: Basic Concepts](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Basic-Concepts)
