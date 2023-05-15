@@ -71,5 +71,6 @@ So instead of editing a text file similar to above, I can do this instead:
 
 This should be enough explanation (with the working example) to get you started in using this system in recipe making. You may see the closing remarks if you wish, but you should be good to go. 
 
+## [Next: Final Notes ](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Final-Notes)
 
  
