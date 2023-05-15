@@ -17,3 +17,5 @@ https://steamcommunity.com/id/SDGSteam/myworkshopfiles/?section=guides&appid=304
 ## The Discord Server of the Game Itself:
 https://discord.gg/unturned
 ************
+
+## [Next: Installation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Installation)
