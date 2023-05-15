@@ -33,7 +33,7 @@ What is happening "under the hood" is that when you provide **.dat file objects*
 
 **This creates a .dat file object**, the kind mentioned in the previous [Database Documentation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/.dat-File-Database) preceding this doc.  
 
-The data file must be named after the mod folder itself. Study this screenshot:
+The data file must be named after the item's folder itself. Study this screenshot:
 
 ![Mod Folder Structure](https://github.com/LeoBlanchette/PuggosWorldSDK/blob/main/Documentation/Images/7-Dat-File-Example-2.png)
 
