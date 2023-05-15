@@ -2,7 +2,7 @@
 
 > When Laird Hamilton surfs the 20-foot waves, he makes it look cool. But when I do it it is a life-threatening situation. 
 
-With the technological world advancing, app design and gamified systems will become more common. Facebook's meta is a good example of that. So if you are newly venturing into modding at a young age, you should be encouraged not to give up. You'll be riding the 20-foot waves soon enough. Other moddable games that utilize unity are:
+With the technological world advancing, app design and gamified systems will become more common. Facebook's meta is a good example of that. So if you are newly venturing into modding at a young age, you should be encouraged not to give up. You'll be riding the 20-foot waves soon enough. Other moddable games that utilize Unity are:
 
 * VR - Chat https://hello.vrchat.com/
 * Cities Skylines - https://www.paradoxinteractive.com/games/cities-skylines/about
