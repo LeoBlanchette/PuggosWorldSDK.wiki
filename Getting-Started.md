@@ -1,4 +1,5 @@
-**If you are already experienced in Unturned modding, please skip this.**
+**If you are already experienced in Unturned modding, please skip this. [Next: Installation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Installation)**
+
 
 Getting initiated into any sort of game modding can be a brutal process. Depending on the game you are modding, you may find yourself working in a black box at times, learning the system through trial and error. However modding games can actually be a convenient gateway into game design and computer science. It is a very special artform. You may even become a hacker!
 
@@ -16,6 +17,6 @@ https://steamcommunity.com/id/SDGSteam/myworkshopfiles/?section=guides&appid=304
 
 ## The Discord Server of the Game Itself:
 https://discord.gg/unturned
-************
 
 ## [Next: Installation](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Installation)
+
