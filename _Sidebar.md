@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 
 - [Introduction](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Introduction)
 - [Getting Started](https://github.com/LeoBlanchette/PuggosWorldSDK/wiki/Getting-Started)
