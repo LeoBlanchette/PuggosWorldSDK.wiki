@@ -20,3 +20,8 @@ This stuff looks easy until we try it ourselves. Unturned looks deceptively simp
 If you have any issues with the PuggosWorldSDK, please log them in the github project https://github.com/LeoBlanchette/PuggosWorldSDK/
 
 And if you require help modding, I have found the Unturned discord https://discord.gg/unturned to be most useful. 
+
+
+### After creating your mods, you must properly showcase them...
+
+See this other Unity project I've made just for that purpose: Unity 3d Model Showcase https://github.com/LeoBlanchette/Unity3dModelShowcase
