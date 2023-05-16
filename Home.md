@@ -4,7 +4,7 @@ This is a modding utility for the game [Unturned](https://store.steampowered.com
 
 ## To get started, please see the **Table of Contents** to the right of this wiki. 
 
-[Note: Insert an exceptionally funny Unturned meme here, preferably related to modding.] 
+![Funny Unturned Meme](https://preview.redd.it/zec8etl7frp41.png?width=640&crop=smart&auto=webp&v=enabled&s=6d353dd402b6162c8829bd13d09ab38a47f9507f)
 
 ***
 
